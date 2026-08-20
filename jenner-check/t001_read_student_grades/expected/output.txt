@@ -1,0 +1,56 @@
+
+  Obs     studentID    semester    assignment         score
+    1             1  FALL        QUIZ 1                   8
+    2             1  FALL        QUIZ 2                   7
+    3             1  FALL        MIDTERM                 25
+    4             1  FALL        QUIZ 3                   6
+    5             1  FALL        EXTRA CREDIT             3
+    6             1  FALL        FINAL                   40
+    7             1  SPRING      QUIZ 1                   9
+    8             1  SPRING      QUIZ 2                   9
+    9             1  SPRING      MIDTERM                 26
+   10             1  SPRING      QUIZ 3                   7
+   11             1  SPRING      FINAL                   42
+   12             2  FALL        QUIZ 1                   6
+   13             2  FALL        QUIZ 2                   6
+   14             2  FALL        MIDTERM                 22
+   15             2  FALL        QUIZ 3                   7
+   16             2  FALL        EXTRA CREDIT             3
+   17             2  FALL        FINAL                   39
+   18             2  SPRING      QUIZ 1                   8
+   19             2  SPRING      QUIZ 2                   6
+   20             2  SPRING      MIDTERM                 22
+   21             2  SPRING      QUIZ 3                   7
+   22             2  SPRING      FINAL                   42
+   23             3  FALL        QUIZ 1                   8
+   24             3  FALL        QUIZ 2                   9
+   25             3  FALL        MIDTERM                 27
+   26             3  FALL        QUIZ 3                   7
+   27             3  FALL        EXTRA CREDIT             3
+   28             3  FALL        FINAL                   42
+   29             3  SPRING      QUIZ 1                   9
+   30             3  SPRING      QUIZ 2                  10
+   31             3  SPRING      MIDTERM                 27
+   32             3  SPRING      QUIZ 3                   6
+   33             3  SPRING      FINAL                   38
+   34             4  FALL        QUIZ 1                   8
+   35             4  FALL        QUIZ 2                   8
+   36             4  FALL        MIDTERM                 26
+   37             4  FALL        QUIZ 3                   7
+   38             4  FALL        FINAL                   44
+   39             4  SPRING      QUIZ 1                  10
+   40             4  SPRING      QUIZ 2                  10
+   41             4  SPRING      MIDTERM                 25
+   42             4  SPRING      QUIZ 3                   8
+   43             4  SPRING      FINAL                   43
+   44             5  FALL        QUIZ 1                   5
+   45             5  FALL        QUIZ 2                   4
+   46             5  FALL        MIDTERM                 18
+   47             5  FALL        QUIZ 3                   6
+   48             5  FALL        FINAL                   33
+   49             5  SPRING      QUIZ 1                   5
+   50             5  SPRING      QUIZ 2                   6
+   51             5  SPRING      MIDTERM                 19
+   52             5  SPRING      QUIZ 3                   3
+   53             5  SPRING      FINAL                   34
+

@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-20T12:05:00Z",
+  "_captured_run_id": "r_1fcf0f9216d844e186666e05d545a072",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 53 rows from DATALINES.",
+    "NOTE: Wrote student_grades (53 rows, 4 columns).",
+    "NOTE: PROC PRINT completed: 53 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

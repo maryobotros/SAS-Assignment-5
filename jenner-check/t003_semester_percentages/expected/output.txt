@@ -1,0 +1,8 @@
+
+  Obs     studentID  fall_semester_raw  fall_semester_adj  spring_semester_raw  spring_semester_adj
+    1             1                89%             92.22%                  93%               95.56%
+    2             2                83%             85.56%                  85%               87.78%
+    3             3                96%             98.89%                  90%               93.33%
+    4             4                93%             95.56%                  96%               97.78%
+    5             5                66%             68.89%                  67%               71.11%
+
