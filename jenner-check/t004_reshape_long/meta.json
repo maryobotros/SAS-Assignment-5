@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_reshape_long",
+  "source_file": "SAS Assignment 5.sas",
+  "source_blob_sha": "8b6b6d30d88723ec15fea23b93f485ce24bedd57",
+  "source_commit": "3ecb7bbbb40aab9d49f6dc8eaaa91a43077a87a2",
+  "notes": "Question #4: expands the one-row-per-student summary from Question #3 into a long/tidy layout (one row per student x semester x Raw/Adjusted) using a do _n_=1 to 4 loop with explicit OUTPUT, intended for downstream plotting. Chains Q1+Q2+Q3 final blocks unmodified except for the Q1 DATALINES substitution shared with the other bundles."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_semester_percentages",
+  "source_file": "SAS Assignment 5.sas",
+  "source_blob_sha": "8b6b6d30d88723ec15fea23b93f485ce24bedd57",
+  "source_commit": "3ecb7bbbb40aab9d49f6dc8eaaa91a43077a87a2",
+  "notes": "Question #3 (the 'Final code' block): rolls the per-semester records from Question #2 into one record per student, computing raw and extra-credit-adjusted percentage scores for Fall and Spring via the PERCENT10. and PERCENT10.2 formats. Chains the Q1 read and Q2 final block (unmodified logic) as prerequisites; same DATALINES substitution as t001/t002 for Q1."
+}

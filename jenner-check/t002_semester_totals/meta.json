@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_semester_totals",
+  "source_file": "SAS Assignment 5.sas",
+  "source_blob_sha": "8b6b6d30d88723ec15fea23b93f485ce24bedd57",
+  "source_commit": "3ecb7bbbb40aab9d49f6dc8eaaa91a43077a87a2",
+  "notes": "Question #2 (the 'Final code' block only, the author's earlier rough attempts were left out): collapses per-assignment rows into one record per student per semester using BY-group first./last. processing and RETAIN, excluding extra credit from the total and separately tracking the lowest quiz score and an extra-credit completion flag. Produces exactly the 10 records the assignment calls for. Same DATALINES substitution as t001 for Q1; DATA step logic for Q2 unmodified."
+}

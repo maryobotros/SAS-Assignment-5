@@ -1,0 +1,23 @@
+
+  Obs     studentID   score  semester  type
+    1             1  89.00%  Fall      Raw
+    2             1  92.22%  Fall      Adj
+    3             1  93.00%  Spri      Raw
+    4             1  95.56%  Spri      Adj
+    5             2  83.00%  Fall      Raw
+    6             2  85.56%  Fall      Adj
+    7             2  85.00%  Spri      Raw
+    8             2  87.78%  Spri      Adj
+    9             3  96.00%  Fall      Raw
+   10             3  98.89%  Fall      Adj
+   11             3  90.00%  Spri      Raw
+   12             3  93.33%  Spri      Adj
+   13             4  93.00%  Fall      Raw
+   14             4  95.56%  Fall      Adj
+   15             4  96.00%  Spri      Raw
+   16             4  97.78%  Spri      Adj
+   17             5  66.00%  Fall      Raw
+   18             5  68.89%  Fall      Adj
+   19             5  67.00%  Spri      Raw
+   20             5  71.11%  Spri      Adj
+

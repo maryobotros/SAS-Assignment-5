@@ -1,0 +1,13 @@
+
+  Obs     studentID    semester  total_excl_ec  total_excl_lowest  ec
+    1             1  FALL                   86                 80   1
+    2             1  SPRING                 93                 86   0
+    3             2  FALL                   80                 74   1
+    4             2  SPRING                 85                 79   0
+    5             3  FALL                   93                 86   1
+    6             3  SPRING                 90                 84   0
+    7             4  FALL                   93                 86   0
+    8             4  SPRING                 96                 88   0
+    9             5  FALL                   66                 62   0
+   10             5  SPRING                 67                 64   0
+
